@@ -1,0 +1,14 @@
+C:\Users\IHEFE\Documents\Hotel\bin\Debug\net9.0\Hotel.exe
+C:\Users\IHEFE\Documents\Hotel\bin\Debug\net9.0\Hotel.deps.json
+C:\Users\IHEFE\Documents\Hotel\bin\Debug\net9.0\Hotel.runtimeconfig.json
+C:\Users\IHEFE\Documents\Hotel\bin\Debug\net9.0\Hotel.dll
+C:\Users\IHEFE\Documents\Hotel\bin\Debug\net9.0\Hotel.pdb
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\Hotel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\Hotel.AssemblyInfoInputs.cache
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\Hotel.AssemblyInfo.cs
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\Hotel.csproj.CoreCompileInputs.cache
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\Hotel.dll
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\refint\Hotel.dll
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\Hotel.pdb
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\Hotel.genruntimeconfig.cache
+C:\Users\IHEFE\Documents\Hotel\obj\Debug\net9.0\ref\Hotel.dll
